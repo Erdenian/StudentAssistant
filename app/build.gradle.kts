@@ -177,7 +177,7 @@ dependencies {
     rootProject.subprojects {
         afterEvaluate {
             pluginManager.apply(libs.plugins.kover.get().pluginId)
-            kover(project(path))
+            kover(rootProject.dependencies.project(path))
         }
     }
 }

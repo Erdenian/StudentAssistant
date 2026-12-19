@@ -84,7 +84,7 @@ internal class LessonEditorViewModelTest {
         assertEquals("", viewModel.subjectName.value)
         assertEquals(DayOfWeek.MONDAY, viewModel.dayOfWeek.value)
         assertEquals(defaultStartTime, viewModel.startTime.value)
-        assertEquals(defaultStartTime.plus(defaultDuration), viewModel.endTime.value)
+        assertEquals(defaultStartTime + defaultDuration, viewModel.endTime.value)
     }
 
     @Test
