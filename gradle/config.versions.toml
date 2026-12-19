@@ -1,4 +1,5 @@
 [versions]
-minSdk = "23"
+minSdk = "24"
 compileSdk = "37"
+compileSdkMinor = "2"
 targetSdk = "37"

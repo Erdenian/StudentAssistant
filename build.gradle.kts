@@ -155,6 +155,7 @@ subprojectsAfterEvaluate {
     configureAndroidIfExists {
         ifApplication {
             compileSdk = config.versions.compileSdk.get().toInt()
+            compileSdkMinor = config.versions.compileSdkMinor.get().toInt()
 
             defaultConfig {
                 minSdk = config.versions.minSdk.get().toInt()
@@ -163,6 +164,7 @@ subprojectsAfterEvaluate {
         }
         ifLibrary {
             compileSdk = config.versions.compileSdk.get().toInt()
+            compileSdkMinor = config.versions.compileSdkMinor.get().toInt()
 
             defaultConfig {
                 minSdk = config.versions.minSdk.get().toInt()

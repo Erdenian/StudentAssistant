@@ -6,6 +6,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- Минимальная поддерживаемая версия Android повышена до 7.0 (API 24)
+
 ## [0.8.1] - 2026-07-30
 
 ### Changed

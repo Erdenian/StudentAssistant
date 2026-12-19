@@ -269,7 +269,7 @@ internal class LessonRepositoryImplTest {
             byWeekday = ByWeekdayEntity(DayOfWeek.MONDAY, listOf(true), 10L),
         )
 
-        val expected = LocalTime.of(11, 30).plus(settingsRepository.defaultBreakDuration)
+        val expected = LocalTime.of(11, 30) + settingsRepository.defaultBreakDuration
         assertEquals(expected, repository.getNextStartTime(1L, DayOfWeek.MONDAY))
     }
 
