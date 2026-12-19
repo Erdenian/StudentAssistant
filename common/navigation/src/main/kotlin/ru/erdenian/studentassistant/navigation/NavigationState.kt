@@ -84,7 +84,7 @@ fun NavigationState.toEntries(
         rememberDecoratedNavEntries(
             backStack = stack,
             entryDecorators = decorators,
-            entryProvider = { entryProvider(it).disableUserInteractionOnNavigation() },
+            entryProvider = { entryProvider(it).disableUserInteractionOnNavigation(it) },
         )
     }
 
@@ -93,10 +93,10 @@ fun NavigationState.toEntries(
         .toMutableStateList()
 }
 
-private fun <T : Any> NavEntry<T>.disableUserInteractionOnNavigation() = NavEntry(navEntry = this) {
+private fun <T : Any> NavEntry<T>.disableUserInteractionOnNavigation(key: T) = NavEntry(navEntry = this) {
     val navigationState = LocalNavigator.current.state
     val backStack = navigationState.backStacks[navigationState.topLevelRoute]
-    val isInteractive = backStack?.last()?.toString() == this.contentKey
+    val isInteractive = backStack?.last() == key
 
     Box {
         Content()
